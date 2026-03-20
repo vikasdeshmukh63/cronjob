@@ -1,0 +1,25 @@
+{
+  "name": "tendertracker-cronjob",
+  "version": "1.0.0",
+  "description": "Standalone cron service for Tender Tracker — submission reminders via email & in-app notifications",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test-email": "node src/test-email.js",
+    "run-job-once": "node src/run-job-once.js"
+  },
+  "dependencies": {
+    "date-fns": "^3.6.0",
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.14",
+    "pg": "^8.12.0",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
